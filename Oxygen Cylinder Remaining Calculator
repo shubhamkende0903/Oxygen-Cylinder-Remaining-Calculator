@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() {
+    float capacity, used, remaining;
+
+    printf("Enter Cylinder Capacity: ");
+    scanf("%f", &capacity);
+
+    printf("Enter Oxygen Used: ");
+    scanf("%f", &used);
+
+    if (capacity >= 0 && used >= 0 && used <= capacity) {
+        remaining = capacity - used;
+
+        printf("Remaining Oxygen = %.2f\n", remaining);
+    } else {
+        printf("Invalid values\n");
+    }
+
+    return 0;
+}
